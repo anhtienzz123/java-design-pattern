@@ -22,3 +22,6 @@ buildNumber.properties
 
 # Eclipse / VS Code annotation processor config
 .factorypath
+
+# Ignore code demo
+/src/main/java/zdemo
